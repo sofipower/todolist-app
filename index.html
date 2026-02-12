@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>할 일을 해내자🚀</title>
+    <!--BootStrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+    
+
+</head>
+<body class="dark">
+    <div class="app">
+        <h1>할 일을 해내자🚀</h1>
+
+        <!--상단 탭-->
+        <div class="tabs">
+            <div class="tab active" data-filter="all">전체</div>
+            <div class="tab" data-filter="active">진행중</div>
+            <div class="tab" data-filter="completed">완료</div>
+            <span class="underline"></span>   <!--밑줄-->
+        </div>
+
+        <!--할일 추가 입력-->
+        <div class="input-area">
+            <input type="text" id="todo-input" placeholder="할 일을 입력하세요" enterkeyhint="done"/>
+            <button id="add-btn">+</button>
+        </div>
+
+        <!--할일 목록-->
+        <ul id="todo-list">
+            <li class="todo-item" data-id="123" draggable="true">
+                <span class="drag-handle"> ☰ </span>   <!--드래그 핸들-->
+                <span class="todo-text"></span>
+            </li>
+        </ul>
+    </div>
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
